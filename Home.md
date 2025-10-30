@@ -1,14 +1,19 @@
-## UI 🚁##
+## UI 🚁
+
 implemented using [radix-ui](https://www.radix-ui.com/)
 -------
-## Database 📖 ##
-implemented using [Prisma] (https://www.prisma.io/docs/orm/prisma-schema)
+## Database 📖
+
+implemented using [Prisma](https://www.prisma.io/docs/orm/prisma-schema)
 --------
-## Calendar⏰##
+## Calendar⏰
+
 implemented by leveraging [Schedule-X](https://schedule-x.dev/docs)
 --------
-## QR code 🎟️ ##
+## QR code 🎟️
+
 implemented leveraging [TBD](google.com)
 ------------- 
-## Authentication 🔑 ##
+## Authentication 🔑
+
 Implemented using [JWT](https://schedule-x.dev/docs)
