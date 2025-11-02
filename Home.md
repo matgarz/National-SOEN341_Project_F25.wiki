@@ -1,7 +1,7 @@
 ### Here's a recap:  
 
 
-We have 3 types of users: student, organizer and admin.
+We have 3 types of users: student, organizer and admin. The whole point is for students to view events, buy tickets and save them to their calendar. The organizers make the events happen, the admin makes sure rules are being followed and students have fun 💯 
 
 
 ### Architecture  
