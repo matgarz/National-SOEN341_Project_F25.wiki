@@ -21,6 +21,6 @@ A student is able to sign up and show up in an attendee list when buying a ticke
 
 The calendar is available to all students to save their events, once an event is saved to your calendar your ticket in the event information.
 
-<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/d27126dc-cca6-4552-b8d9-e83352ecc3d5" />
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/efe42e15-b6d7-476d-abba-e29a028e67a3" />
 
 
