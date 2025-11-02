@@ -9,9 +9,13 @@ The search engine has filters that help a student look for specific events of th
 
 Separate from the search engine it enables the exploration of all events available unfiltered
 
+### Ticket Payment  
+
+Student has access to payment form to purchase a ticket
+
 ### Event Registration  
 
-A student is able to sign up and show up in an attendee list buying a ticket
+A student is able to sign up and show up in an attendee list when buying a ticket
 
 ### Calendar System  
 
