@@ -1,10 +1,9 @@
-### Here's a recap:  
+### Overview:
 
+This page provides a technical architecture of the web project with the help of a diagram and detailed documentation of various components created and how they are connected as well as the libraries and frameworks used to build this beautiful Events Management website project.
 
-We have 3 types of users: student, organizer and admin. The whole point is for students to view events, buy tickets and save them to their calendar. The organizers make the events happen, the admin makes sure rules are being followed and students have fun 💯 
-
-
-### Architecture  
+## arch
+### Technical Architecture: 
 
 The UI is powered by [Radix-UI](https://www.radix-ui.com/) and the server side uses [Prisma](https://www.prisma.io/) for its database, [JWT](https://www.jwt.io/) for account/role management and [Schedule-X](https://schedule-x.dev/) for the calendar.
 
