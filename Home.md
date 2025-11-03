@@ -1,6 +1,6 @@
-### Welcome to the National-SOEN341_Project_F25 wiki!
+## Welcome to the National-SOEN341_Project_F25 wiki!
 
-### Please navigate to one of the menu items shown on the right for 
+## Please navigate to one of the menu items shown on the right for:
 
 ### - Technical Architecture
 ### - Technical Documentation
