@@ -7,6 +7,7 @@
 ### - Administrator User Features
 ### - Organizer User Features
 ### - Student User Features
+### - User Acceptance Test (UAT) Criteria
 
 
 
