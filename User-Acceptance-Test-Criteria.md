@@ -1,6 +1,6 @@
 This page delivers the user acceptance test criteria for the three main web features that have been implemented so far in the project. The criteria specifies the test steps that need to be followed as part of the User Acceptance Tests (UATs) and forms the basis for the implementation of manual as well as automated UATs. The objective of UAT is to ensure full feature implementation, simulating user workflows and verifying both functionality and correct output. 
 
-1. Student Event Experience
+### 1. Student Event Experience
 - Navigate to the student event browsing page/dashboard.
 - Apply a filter by date and verify that only events on or after the selected date show.
 - Apply a filter by category and verify that only events of that category show.
@@ -13,7 +13,7 @@ This page delivers the user acceptance test criteria for the three main web feat
 - Confirm a digital ticket with a unique QR code is displayed under 'Tickets".
 - Verify the ticket can be saved or downloaded.
 
-2. Organizer Event Management
+### 2. Organizer Event Management
 
 - Log in as an organizer.
 - Navigate to the “Create Event” page.
@@ -31,7 +31,7 @@ This page delivers the user acceptance test criteria for the three main web feat
 - Export the attendee list and confirm the CSV file downloads and contains correct data.
 - Use the integrated QR scanner to scan a ticket QR code and confirm it validates the ticket successfully.
 
-3. Administrator Dashboard & Moderation
+### 3. Administrator Dashboard & Moderation
 
 - Log in as an administrator.
 - Navigate to the user management page.
