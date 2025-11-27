@@ -46,3 +46,14 @@ This page delivers the user acceptance test criteria for the three main web feat
 - Add a new organization with required fields (name, description, contact email).
 - Assign roles to users within organizations.
 - Confirm all changes save successfully and show correctly in the system.
+
+### 4. Additional Feature(s)
+
+- Log in as an Organizer.
+- Navigate to the "Create Event" page.
+- Scroll down to the "Generate Event Image with AI" user box
+- Enter text to describe the image you want the GenAI to generate
+- The image will be generated and shown in the user box
+- Click "Use Generated Image" button to upload it to imagebb storage 
+- finish other details for the event and click "create event"
+- the image is now shown with the corresponding event.
